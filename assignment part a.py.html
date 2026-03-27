@@ -1,0 +1,127 @@
+<html>
+<head>
+<title>assignment part a.py</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #bcbec4;}
+.s1 { color: #bcbec4;}
+.s2 { color: #6aab73;}
+.s3 { color: #cf8e6d;}
+.s4 { color: #2aacb8;}
+.s5 { color: #7a7e85;}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+assignment part a.py</font>
+</center></td></tr></table>
+<pre><span class="s0">n </span><span class="s1">= [</span><span class="s2">&quot;Picard&quot;</span><span class="s1">, </span><span class="s2">&quot;Riker&quot;</span><span class="s1">, </span><span class="s2">&quot;Data&quot;</span><span class="s1">, </span><span class="s2">&quot;Worf&quot;</span><span class="s1">]</span>
+<span class="s0">r </span><span class="s1">= [</span><span class="s2">&quot;Captain&quot;</span><span class="s1">, </span><span class="s2">&quot;Commander&quot;</span><span class="s1">, </span><span class="s2">&quot;Lt. Commander&quot;</span><span class="s1">, </span><span class="s2">&quot;Lieutenant&quot;</span><span class="s1">]</span>
+<span class="s0">d </span><span class="s1">= [</span><span class="s2">&quot;Command&quot;</span><span class="s1">, </span><span class="s2">&quot;Command&quot;</span><span class="s1">, </span><span class="s2">&quot;Operations&quot;</span><span class="s1">, </span><span class="s2">&quot;Security&quot;</span><span class="s1">]</span>
+
+<span class="s0">active </span><span class="s1">= </span><span class="s3">True</span>
+
+
+<span class="s3">def </span><span class="s0">run_system_monolith</span><span class="s1">():</span>
+    <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;BOOTING SYSTEM...&quot;</span><span class="s1">)</span>
+    <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;...&quot;</span><span class="s1">)</span>
+    <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;WELCOME TO FLEET COMMAND&quot;</span><span class="s1">)</span>
+
+
+    <span class="s3">for </span><span class="s0">loading </span><span class="s3">in </span><span class="s0">range</span><span class="s1">(</span><span class="s4">0</span><span class="s1">,</span><span class="s4">5</span><span class="s1">):</span><span class="s5">#correction 1</span>
+        <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;Loading module &quot; </span><span class="s1">+ </span><span class="s0">str</span><span class="s1">(</span><span class="s0">loading</span><span class="s1">))</span>
+
+
+
+<span class="s3">while True</span><span class="s1">:</span>
+        <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;</span><span class="s3">\n</span><span class="s2">--- MENU ---&quot;</span><span class="s1">)</span>
+        <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;1. View Crew&quot;</span><span class="s1">)</span>
+        <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;2. Add Crew&quot;</span><span class="s1">)</span>
+        <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;3. Remove Crew&quot;</span><span class="s1">)</span>
+        <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;4. Analyze Data&quot;</span><span class="s1">)</span>
+        <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;5. Exit&quot;</span><span class="s1">)</span>
+
+
+        <span class="s0">opt </span><span class="s1">= </span><span class="s0">input</span><span class="s1">(</span><span class="s2">&quot;Select option: &quot;</span><span class="s1">)</span>
+
+        <span class="s3">if </span><span class="s0">opt </span><span class="s1">== </span><span class="s2">&quot;1&quot;</span><span class="s1">: </span><span class="s5"># correction 2</span>
+
+            <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;Current Crew List:&quot;</span><span class="s1">)</span>
+
+
+            <span class="s3">for </span><span class="s0">i </span><span class="s3">in </span><span class="s0">range</span><span class="s1">(</span><span class="s0">len</span><span class="s1">(</span><span class="s0">n</span><span class="s1">)):</span><span class="s5"># correction 3</span>
+                <span class="s0">print</span><span class="s1">(</span><span class="s0">n</span><span class="s1">[</span><span class="s0">i</span><span class="s1">] + </span><span class="s2">&quot; - &quot; </span><span class="s1">+ </span><span class="s0">r</span><span class="s1">[</span><span class="s0">i</span><span class="s1">] + </span><span class="s2">&quot; - &quot; </span><span class="s1">+ </span><span class="s0">d</span><span class="s1">[</span><span class="s0">i</span><span class="s1">])</span><span class="s5"># correction 4</span>
+
+
+
+        <span class="s3">elif </span><span class="s0">opt </span><span class="s1">== </span><span class="s2">&quot;2&quot;</span><span class="s1">:</span>
+            <span class="s0">new_name </span><span class="s1">= </span><span class="s0">input</span><span class="s1">(</span><span class="s2">&quot;Name: &quot;</span><span class="s1">)</span><span class="s5">#correction 5</span>
+
+            <span class="s0">new_rank </span><span class="s1">= </span><span class="s0">input</span><span class="s1">(</span><span class="s2">&quot;Rank: &quot;</span><span class="s1">)</span>
+            <span class="s0">new_div </span><span class="s1">= </span><span class="s0">input</span><span class="s1">(</span><span class="s2">&quot;Division: &quot;</span><span class="s1">)</span>
+
+            <span class="s0">n</span><span class="s1">.</span><span class="s0">append</span><span class="s1">(</span><span class="s0">new_name</span><span class="s1">)</span>
+            <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;Crew member added.&quot;</span><span class="s1">)</span>
+            <span class="s0">r</span><span class="s1">.</span><span class="s0">append</span><span class="s1">(</span><span class="s0">new_rank</span><span class="s1">)</span>
+            <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;rank added&quot;</span><span class="s1">)</span>
+            <span class="s0">d</span><span class="s1">.</span><span class="s0">append</span><span class="s1">(</span><span class="s0">new_div</span><span class="s1">)</span>
+            <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;division added&quot;</span><span class="s1">)</span>
+
+
+        <span class="s3">elif </span><span class="s0">opt </span><span class="s1">== </span><span class="s2">&quot;3&quot;</span><span class="s1">:</span>
+            <span class="s0">rem </span><span class="s1">= </span><span class="s0">input</span><span class="s1">(</span><span class="s2">&quot;Name to remove: &quot;</span><span class="s1">)</span>
+            <span class="s3">if </span><span class="s0">rem </span><span class="s3">in </span><span class="s0">n</span><span class="s1">:</span><span class="s5">## correction 6</span>
+                <span class="s0">idx </span><span class="s1">= </span><span class="s0">n</span><span class="s1">.</span><span class="s0">index</span><span class="s1">(</span><span class="s0">rem</span><span class="s1">)</span>
+            <span class="s0">n</span><span class="s1">.</span><span class="s0">pop</span><span class="s1">(</span><span class="s0">idx</span><span class="s1">)</span>
+            <span class="s0">r</span><span class="s1">.</span><span class="s0">pop</span><span class="s1">(</span><span class="s0">idx</span><span class="s1">)</span>
+            <span class="s0">d</span><span class="s1">.</span><span class="s0">pop</span><span class="s1">(</span><span class="s0">idx</span><span class="s1">)</span>
+            <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;Removed.&quot;</span><span class="s1">)</span>
+
+
+
+        <span class="s3">elif </span><span class="s0">opt </span><span class="s1">== </span><span class="s2">&quot;4&quot;</span><span class="s1">:</span>
+            <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;Analyzing...&quot;</span><span class="s1">)</span>
+            <span class="s0">count </span><span class="s1">= </span><span class="s4">0</span>
+
+            <span class="s3">for </span><span class="s0">rank </span><span class="s3">in </span><span class="s0">r</span><span class="s1">:</span>
+                <span class="s3">if </span><span class="s0">rank </span><span class="s1">== </span><span class="s2">&quot;Captain&quot; </span><span class="s3">or </span><span class="s2">&quot;Commander&quot;</span><span class="s1">:</span>
+                    <span class="s0">count </span><span class="s1">= </span><span class="s0">count </span><span class="s1">+ </span><span class="s4">1</span>
+            <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;High ranking officers: &quot;</span><span class="s1">, </span><span class="s0">count</span><span class="s1">)</span><span class="s5"># correction 7</span>
+
+
+
+        <span class="s3">elif </span><span class="s0">opt </span><span class="s1">== </span><span class="s2">&quot;5&quot;</span><span class="s1">:</span>
+            <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;Shutting down.&quot;</span><span class="s1">)</span>
+            <span class="s3">break</span>
+
+        <span class="s3">else</span><span class="s1">:</span>
+            <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;Invalid.&quot;</span><span class="s1">)</span>
+
+        <span class="s5"># System check based on real data</span>
+        <span class="s3">if </span><span class="s0">len</span><span class="s1">(</span><span class="s0">n</span><span class="s1">) &gt; </span><span class="s4">0</span><span class="s1">:</span>
+            <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;System Check OK&quot;</span><span class="s1">)</span>
+            <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;Database has entries.&quot;</span><span class="s1">)</span>
+        <span class="s3">else</span><span class="s1">:</span>
+            <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;System Failure&quot;</span><span class="s1">)</span>
+            <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;Database empty.&quot;</span><span class="s1">)</span>
+
+    <span class="s5"># Simulate idle state meaningfully</span>
+<span class="s0">fuel </span><span class="s1">= </span><span class="s4">100</span>
+<span class="s3">while </span><span class="s0">fuel </span><span class="s1">&gt; </span><span class="s4">0</span><span class="s1">:</span>
+    <span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;Idling...&quot;</span><span class="s1">)</span>
+    <span class="s0">fuel </span><span class="s1">-= </span><span class="s4">50</span>
+
+<span class="s0">print</span><span class="s1">(</span><span class="s2">&quot;End of cycle.&quot;</span><span class="s1">)</span>
+
+<span class="s0">run_system_monolith</span><span class="s1">()</span><span class="s5"># correction 8</span>
+
+
+
+
+
+
+</pre>
+</body>
+</html>
